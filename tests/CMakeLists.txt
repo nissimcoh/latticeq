@@ -6,7 +6,7 @@ FetchContent_Declare(
 set(INSTALL_GTEST OFF CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(googletest)
 
-add_executable(latticeq_tests test_zn.cpp test_dn.cpp test_second_moment.cpp)
+add_executable(latticeq_tests test_zn.cpp test_dn.cpp test_second_moment.cpp test_e8.cpp test_an.cpp)
 target_link_libraries(latticeq_tests PRIVATE latticeq::latticeq GTest::gtest_main)
 
 if(MSVC)
